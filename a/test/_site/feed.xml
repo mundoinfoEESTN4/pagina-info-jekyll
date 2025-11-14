@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="http://localhost:4000/feed.xml" rel="self" type="application/atom+xml" /><link href="http://localhost:4000/" rel="alternate" type="text/html" /><updated>2025-11-14T20:08:09-03:00</updated><id>http://localhost:4000/feed.xml</id><title type="html">Departamento de Informatica - Tecnica 4</title><subtitle>Departamento de Informatica - Tecnica 4</subtitle><entry><title type="html">💡 Proyecto: SomosTecnica4</title><link href="http://localhost:4000/vlogs/2025/11/12/somostecnica4.html" rel="alternate" type="text/html" title="💡 Proyecto: SomosTecnica4" /><published>2025-11-12T09:00:00-03:00</published><updated>2025-11-12T09:00:00-03:00</updated><id>http://localhost:4000/vlogs/2025/11/12/somostecnica4</id><content type="html" xml:base="http://localhost:4000/vlogs/2025/11/12/somostecnica4.html"><![CDATA[<h1 id="qué-es-somos-tecnica-4">¿Qué es Somos Tecnica 4?</h1>
+
+<p>¡Hola! 😊</p>
+
+<p>Te contamos un poco sobre nuestro proyecto. Nuestro proyecto se llama “Somos Técnica 4” y surgió con la idea de mostrar todo lo que pasa en la escuela —torneos, proyectos, logros, actividades— para que no quede solo “puertas adentro”.</p>
+
+<p>Creamos y publicamos contenido en redes, principalmente en Instagram, con videos que combinan información, creatividad y la vida diaria del colegio, buscando que tanto los alumnos como los profes y familias se sientan parte. 💻🎥</p>
+
+<p>En resumen, nuestro objetivo es darle visibilidad a la Técnica 4 y fomentar el orgullo institucional, mostrando el esfuerzo de todos desde un enfoque moderno y cercano. 🙌</p>
+
+<p><img src="/images/SomosTecnica4.png" alt="logo" />
+Proyecto SomosTecnica4-audiovisual</p>]]></content><author><name></name></author><category term="Vlogs" /><category term="Visualizacion" /><category term="Entrenimiento" /><summary type="html"><![CDATA[¿Qué es Somos Tecnica 4?]]></summary></entry><entry><title type="html">💡 Proyecto: Inmerso</title><link href="http://localhost:4000/juego/2025/11/12/inmerso.html" rel="alternate" type="text/html" title="💡 Proyecto: Inmerso" /><published>2025-11-12T09:00:00-03:00</published><updated>2025-11-12T09:00:00-03:00</updated><id>http://localhost:4000/juego/2025/11/12/inmerso</id><content type="html" xml:base="http://localhost:4000/juego/2025/11/12/inmerso.html"><![CDATA[<h1 id="qué-es-inmerso">¿Qué es Inmerso?</h1>
+
+<p>“Inmerso” es un videojuego del género roguelike en 2D, ambientado en un misterioso sistema de cuevas submarinas. El jugador asume el papel de un buzo explorador, cuya misión es adentrarse en las profundidades del océano para descubrir pasadizos ocultos, enfrentarse a criaturas marinas y sobrevivir en un entorno hostil e impredecible.</p>
+
+<p>El mundo del juego se genera de manera procedural, utilizando algoritmos como Random Walk y Binary Space Partitioning (BSP). Gracias a estos métodos, cada partida ofrece un mapa completamente nuevo, con habitaciones interconectadas por corredores de formas y tamaños variables, lo que garantiza una experiencia única e irrepetible en cada exploración.</p>
+
+<p>Los enemigos submarinos presentan animaciones y patrones de ataque creados a mano, lo que aporta un toque artesanal y detallado a la jugabilidad. Estos adversarios no solo representan un desafío en términos de combate, sino que también contribuyen a la atmósfera inmersiva y tensa del entorno acuático.</p>
+
+<p>Además de la exploración y el combate, el diseño de “Inmerso” busca transmitir una sensación constante de aislamiento y descubrimiento, apoyándose en la iluminación tenue, los efectos visuales del agua y una ambientación sonora que refuerza la profundidad y el misterio del océano. En conjunto, “Inmerso” propone una experiencia desafiante y envolvente, donde la estrategia, la exploración y la supervivencia se combinan para ofrecer un viaje único a través de las profundidades desconocidas del mar.</p>
+
+<p><img src="/images/Inmerso.png" alt="logo" />
+Proyecto Inmerso — videojuego.</p>]]></content><author><name></name></author><category term="Juego" /><category term="C#" /><category term="Unity" /><category term="Libre sprite" /><summary type="html"><![CDATA[¿Qué es Inmerso?]]></summary></entry><entry><title type="html">💡 Proyecto: Ecofil</title><link href="http://localhost:4000/resiclaje/2025/11/12/ecofil.html" rel="alternate" type="text/html" title="💡 Proyecto: Ecofil" /><published>2025-11-12T09:00:00-03:00</published><updated>2025-11-12T09:00:00-03:00</updated><id>http://localhost:4000/resiclaje/2025/11/12/ecofil</id><content type="html" xml:base="http://localhost:4000/resiclaje/2025/11/12/ecofil.html"><![CDATA[<h1 id="qué-es-ecofil">¿Qué es Ecofil?</h1>
+
+<p>Ecofil es un proyecto que tiene como objetivo transformar botellas de plástico PET en tiras reutilizables, brindando una solución práctica, económica y sostenible para el aprovechamiento de residuos plásticos. A través de un proceso sencillo, las botellas que comúnmente se descartarían se convierten en un material versátil que puede utilizarse en diversas aplicaciones domésticas, educativas o industriales.</p>
+
+<p>La propuesta busca reducir el impacto ambiental generado por el consumo masivo de plásticos de un solo uso, promoviendo al mismo tiempo la conciencia ecológica y la economía circular. Al reutilizar los materiales disponibles, Ecofil contribuye a disminuir la cantidad de desechos que terminan en vertederos o ecosistemas naturales, fomentando hábitos más responsables y sostenibles.</p>
+
+<p>Además, las tiras obtenidas pueden emplearse en múltiples proyectos de manualidades, jardinería, sujeción, impresoras 3D u otras herramientas de fabricación, demostrando que el reciclaje puede combinar funcionalidad, creatividad e innovación. En definitiva, Ecofil representa una alternativa ecológica y accesible que no solo busca reciclar, sino también revalorizar los materiales que ya existen, impulsando un cambio positivo hacia un futuro más sostenible y consciente con el medio ambiente.</p>
+
+<p><img src="/images/Ecofilm.png" alt="logo" /></p>]]></content><author><name></name></author><category term="Resiclaje" /><category term="HTML" /><category term="Botellas" /><category term="Python" /><summary type="html"><![CDATA[¿Qué es Ecofil?]]></summary></entry><entry><title type="html">Welcome To Jekyll</title><link href="http://localhost:4000/2025/11/07/welcome-to-jekyll.html" rel="alternate" type="text/html" title="Welcome To Jekyll" /><published>2025-11-07T00:00:00-03:00</published><updated>2025-11-07T00:00:00-03:00</updated><id>http://localhost:4000/2025/11/07/welcome-to-jekyll</id><content type="html" xml:base="http://localhost:4000/2025/11/07/welcome-to-jekyll.html"><![CDATA[<!-- ---
+layout: post
+title:  "Welcome to Jekyll!"
+date:   2025-11-07 21:23:05 -0300
+categories: jekyll update
+---
+You’ll find this post in your `_posts` directory. Go ahead and edit it and re-build the site to see your changes. You can rebuild the site in many different ways, but the most common way is to run `jekyll serve`, which launches a web server and auto-regenerates your site when a file is updated.
+
+Jekyll requires blog post files to be named according to the following format:
+
+`YEAR-MONTH-DAY-title.MARKUP`
+
+Where `YEAR` is a four-digit number, `MONTH` and `DAY` are both two-digit numbers, and `MARKUP` is the file extension representing the format used in the file. After that, include the necessary front matter. Take a look at the source for this post to get an idea about how it works.
+
+Jekyll also offers powerful support for code snippets:
+
+
+<figure class="highlight"><pre><code class="language-ruby" data-lang="ruby"><span class="k">def</span> <span class="nf">print_hi</span><span class="p">(</span><span class="nb">name</span><span class="p">)</span>
+  <span class="nb">puts</span> <span class="s2">"Hi, </span><span class="si">#{</span><span class="nb">name</span><span class="si">}</span><span class="s2">"</span>
+<span class="k">end</span>
+<span class="n">print_hi</span><span class="p">(</span><span class="s1">'Tom'</span><span class="p">)</span>
+<span class="c1">#=&gt; prints 'Hi, Tom' to STDOUT.</span></code></pre></figure>
+
+
+Check out the [Jekyll docs][jekyll-docs] for more info on how to get the most out of Jekyll. File all bugs/feature requests at [Jekyll’s GitHub repo][jekyll-gh]. If you have questions, you can ask them on [Jekyll Talk][jekyll-talk].
+
+[jekyll-docs]: https://jekyllrb.com/docs/home
+[jekyll-gh]:   https://github.com/jekyll/jekyll
+[jekyll-talk]: https://talk.jekyllrb.com/ -->]]></content><author><name></name></author><summary type="html"><![CDATA[&lt;!– — layout: post title: “Welcome to Jekyll!” date: 2025-11-07 21:23:05 -0300 categories: jekyll update — You’ll find this post in your _posts directory. Go ahead and edit it and re-build the site to see your changes. You can rebuild the site in many different ways, but the most common way is to run jekyll serve, which launches a web server and auto-regenerates your site when a file is updated.]]></summary></entry><entry><title type="html">SCA</title><link href="http://localhost:4000/civer/seguridad/2025/11/06/SCA.html" rel="alternate" type="text/html" title="SCA" /><published>2025-11-06T17:00:00-03:00</published><updated>2025-11-06T17:00:00-03:00</updated><id>http://localhost:4000/civer/seguridad/2025/11/06/SCA</id><content type="html" xml:base="http://localhost:4000/civer/seguridad/2025/11/06/SCA.html"><![CDATA[<h1 id="qué-es-sca">¿Qué es SCA?</h1>
+
+<p>El SCA es una solución de seguridad innovadora que utiliza tecnología NFC y una aplicación móvil para brindar un control de acceso eficiente y conveniente tanto para entornos domésticos como empresariales. Con esta cerradura electrónica, usted podrá acceder fácilmente a su hogar o negocio con solo acercar su teléfono.</p>
+
+<p>Proyecto Agrotech — innovación aplicada a la tecnología agrícola.</p>
+
+<p><img src="/images/SCA.png" alt="logo" /></p>]]></content><author><name></name></author><category term="Civer" /><category term="seguridad" /><category term="C++" /><category term="HTML" /><category term="Python" /><summary type="html"><![CDATA[¿Qué es SCA?]]></summary></entry><entry><title type="html">Proyecto: UserHub</title><link href="http://localhost:4000/sistema/de/usuario/2025/06/12/Userhub.html" rel="alternate" type="text/html" title="Proyecto: UserHub" /><published>2025-06-12T09:00:00-03:00</published><updated>2025-06-12T09:00:00-03:00</updated><id>http://localhost:4000/sistema/de/usuario/2025/06/12/Userhub</id><content type="html" xml:base="http://localhost:4000/sistema/de/usuario/2025/06/12/Userhub.html"><![CDATA[<h1 id="que-es-userhub">¿Que es UserHub?</h1>
+<p>UserHub es una plataforma web diseñada para gestionar usuarios y proyectos de forma sencilla, moderna y conectada. Su propósito es servir como un nexo central entre personas y sus trabajos, ofreciendo una interfaz accesible y visualmente atractiva.</p>
+
+<p>El sistema adopta una arquitectura cliente-servidor. El backend está desarrollado en Django (Python) con base de datos relacional (SQLite o MySQL), mientras que el frontend utiliza HTML, CSS y JavaScript con un diseño moderno. Además, incorpora servicios de logging mediante sockets TCP y se encuentra desplegado en la nube a través de Render.</p>
+
+<p>Gracias a su estructura modular, su enfoque escalable y el uso de tecnologías actuales, UserHub se presenta como una herramienta ideal para la administración digital de proyectos, especialmente en entornos educativos y productivos, impulsando prácticas profesionalizantes y experiencias reales de trabajo.</p>
+
+<p><img src="/images/UserHub.png" alt="logo" /></p>
+
+<p><a href="/docs/UserHub_Informe_Tecnico_Beta.docx">Informe Tecnico</a></p>]]></content><author><name></name></author><category term="Sistema" /><category term="de" /><category term="usuario" /><category term="Cloud" /><category term="Render" /><category term="Python" /><summary type="html"><![CDATA[¿Que es UserHub? UserHub es una plataforma web diseñada para gestionar usuarios y proyectos de forma sencilla, moderna y conectada. Su propósito es servir como un nexo central entre personas y sus trabajos, ofreciendo una interfaz accesible y visualmente atractiva.]]></summary></entry><entry><title type="html">💡 Proyecto: Agrotech</title><link href="http://localhost:4000/cultivos/2025/06/09/agrotech.html" rel="alternate" type="text/html" title="💡 Proyecto: Agrotech" /><published>2025-06-09T09:00:00-03:00</published><updated>2025-06-09T09:00:00-03:00</updated><id>http://localhost:4000/cultivos/2025/06/09/agrotech</id><content type="html" xml:base="http://localhost:4000/cultivos/2025/06/09/agrotech.html"><![CDATA[<h1 id="qué-es-agrotech">¿Qué es Agrotech?</h1>
+
+<p>Este proyecto no solo busca ofrecer una solución innovadora para el riego de plantas, sino también fomentar una conciencia más sostenible respecto a cómo cultivamos nuestros alimentos y cuidamos el medio ambiente. La iniciativa propone la implementación de un sistema automatizado de riego, diseñado para optimizar el uso del agua y garantizar que las plantas reciban la cantidad adecuada de humedad según sus necesidades específicas.</p>
+
+<p>A través de la integración de sensores, controladores y software de monitoreo, el sistema permite supervisar en tiempo real las condiciones del suelo y del entorno, ajustando el riego de forma automática. De esta manera, se evita tanto el desperdicio de agua como el riego insuficiente, contribuyendo a una agricultura más eficiente y responsable con los recursos naturales.</p>
+
+<p>Este proyecto resulta especialmente relevante en un contexto donde la producción sostenible de alimentos se vuelve cada vez más necesaria frente al crecimiento poblacional y los efectos del cambio climático. Además, promueve la adopción de tecnologías inteligentes que combinan innovación, sostenibilidad y cuidado ambiental, inspirando una nueva forma de relacionarnos con la naturaleza a través del uso consciente de la tecnología.
+Proyecto Agrotech — innovación aplicada a la tecnología agrícola.</p>
+
+<p><img src="/images/Agrotech.png" alt="logo" /></p>]]></content><author><name></name></author><category term="Cultivos" /><category term="Arduino" /><category term="Sensores de humedad" /><category term="C++" /><summary type="html"><![CDATA[¿Qué es Agrotech?]]></summary></entry><entry><title type="html">Proyecto: E-boot</title><link href="http://localhost:4000/robot/2025/05/28/eboot.html" rel="alternate" type="text/html" title="Proyecto: E-boot" /><published>2025-05-28T09:00:00-03:00</published><updated>2025-05-28T09:00:00-03:00</updated><id>http://localhost:4000/robot/2025/05/28/eboot</id><content type="html" xml:base="http://localhost:4000/robot/2025/05/28/eboot.html"><![CDATA[<h1 id="qué-es-eboot">¿Qué es Eboot?</h1>
+
+<p>Eboot es un robot diseñado a partir de materiales reciclados, cuyo propósito principal es transmitir y gestionar información relevante sobre distintos aspectos de la institución educativa, tales como profesores, aulas, actividades, horarios y eventos escolares. Este proyecto combina sostenibilidad, innovación tecnológica y funcionalidad, demostrando que es posible crear soluciones inteligentes utilizando recursos reutilizados.</p>
+
+<p>El sistema de Eboot está orientado a mejorar la comunicación dentro de la escuela, brindando datos actualizados de manera rápida y accesible para estudiantes, docentes y personal administrativo. Gracias a su diseño modular y adaptable, puede integrarse fácilmente en diferentes espacios educativos y cumplir funciones informativas diversas.</p>
+
+<p>Además, Eboot cuenta con una función adicional de vigilancia, ya que incorpora una cámara IP capaz de grabar, escuchar y transmitir en tiempo real. Esta característica le permite reforzar la seguridad del entorno escolar y supervisar actividades específicas, todo mientras mantiene un enfoque responsable y educativo en el uso de la tecnología.</p>
+
+<p>En conjunto, Eboot representa un proyecto innovador, ecológico y funcional, que no solo promueve el reciclaje y la reutilización de materiales electrónicos, sino también el uso inteligente de la tecnología para mejorar la comunicación y la seguridad dentro de la comunidad educativa.</p>
+
+<p>Proyecto Agrotech — innovación aplicada a la tecnología agrícola.</p>
+
+<p><img src="/images/E-boot.png" alt="logo" /></p>]]></content><author><name></name></author><category term="Robot" /><category term="Computer" /><category term="Linux" /><category term="Leds" /><category term="Arduino" /><summary type="html"><![CDATA[¿Qué es Eboot?]]></summary></entry></feed>
